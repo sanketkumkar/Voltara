@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Free electric vehicle calculators: charging cost, range, charging time, efficiency, battery usage and more.">
+  <meta name="theme-color" content="#071b1a">
+  <title>Voltora — Smart EV Calculations. Smarter Driving.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">V</span><span>voltora</span></a>
+  <nav><a href="#calculators">Calculators</a><a href="#about">About</a></nav>
+  <a class="top-cta" href="#calculators">Explore tools <span>↗</span></a>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="pulse"></span> THE ELECTRIC DRIVE TOOLKIT</div>
+      <h1>Make every<br><em>kilowatt</em> count.</h1>
+      <p class="hero-lede">Practical EV calculators for real-world decisions. Know what charging costs, how far you can go, and how to get more from every charge.</p>
+      <div class="hero-actions"><a class="button button-primary" href="#calculators">Use free calculators <span>↓</span></a><span class="micro-note">Free to use · No sign-up</span></div>
+      <div class="hero-stats"><div><strong>06</strong><span>Useful tools</span></div><div><strong>100%</strong><span>Free access</span></div><div><strong>Global</strong><span>Built for EV drivers</span></div></div>
+    </div>
+    <div class="hero-art" aria-label="Electric vehicle battery illustration">
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="battery">
+        <div class="battery-cap"></div><div class="battery-inner">
+          <div class="battery-top"><span>BATTERY STATUS</span><b>EV / 01</b></div>
+          <div class="battery-number">84<span>%</span></div>
+          <div class="battery-track"><i></i></div>
+          <div class="battery-bottom"><span>ENERGY READY</span><span>68.4 kWh</span></div>
+        </div>
+      </div>
+      <div class="floating-chip chip-a"><span>⚡</span><div><b>Lower cost</b><small>Smarter charging</small></div></div>
+      <div class="floating-chip chip-b"><span>↗</span><div><b>More range</b><small>Plan with confidence</small></div></div>
+      <div class="art-caption">POWER YOUR NEXT MOVE</div>
+    </div>
+  </section>
+
+  <section class="trust-strip"><span>BUILT FOR EVERYDAY EV OWNERS</span><div><b>CHARGING</b><i></i><b>RANGE</b><i></i><b>EFFICIENCY</b><i></i><b>BATTERY</b></div></section>
+
+  <section class="tools-section" id="calculators">
+    <div class="section-heading"><div><div class="eyebrow dark-eyebrow">THE TOOLBOX</div><h2>EV answers, <em>without the guesswork.</em></h2></div><p>Choose a calculator, enter a few details, and get a clear estimate in seconds.</p></div>
+    <div class="tool-layout">
+      <aside class="tool-sidebar">
+        <button class="tool-tab active" data-tool="charging"><span>01</span><div><b>Charging cost</b><small>What will a full charge cost?</small></div><i>↗</i></button>
+        <button class="tool-tab" data-tool="range"><span>02</span><div><b>Driving range</b><small>How far can your EV go?</small></div><i>↗</i></button>
+        <button class="tool-tab" data-tool="time"><span>03</span><div><b>Charging time</b><small>How long to recharge?</small></div><i>↗</i></button>
+        <button class="tool-tab" data-tool="efficiency"><span>04</span><div><b>EV efficiency</b><small>Understand your energy use</small></div><i>↗</i></button>
+        <button class="tool-tab" data-tool="loss"><span>05</span><div><b>Charging losses</b><small>Energy drawn vs stored</small></div><i>↗</i></button>
+        <button class="tool-tab" data-tool="trip"><span>06</span><div><b>Trip energy planner</b><small>Estimate energy for a trip</small></div><i>↗</i></button>
+      </aside>
+      <section class="calculator-card" aria-live="polite">
+        <div class="calc-header"><div><div class="eyebrow dark-eyebrow" id="calc-kicker">CALCULATOR 01</div><h3 id="calc-title">EV charging cost</h3><p id="calc-description">Estimate how much you’ll pay to charge your electric vehicle.</p></div><div class="calc-icon" id="calc-icon">₹</div></div>
+        <div id="calc-fields" class="calc-fields"></div>
+        <div class="calc-footer"><button class="button button-primary" id="calculate">Calculate result <span>→</span></button><button class="reset-btn" id="reset">Reset</button></div>
+        <div class="result-panel" id="result-panel"><div class="result-label">YOUR ESTIMATE</div><div class="result-main" id="result-main">—</div><div class="result-detail" id="result-detail">Enter your details and calculate to see the result.</div></div>
+        <p class="disclaimer">Estimates are for guidance. Actual results vary by vehicle, charger, temperature, driving style and electricity tariff.</p>
+      </section>
+    </div>
+  </section>
+
+  <section class="feature-band" id="about"><div><div class="eyebrow">WHY VOLTORA</div><h2>Less uncertainty.<br><em>More electric miles.</em></h2></div><p>EV ownership comes with new questions. Voltora turns the numbers behind charging, battery use and range into simple answers you can act on.</p><div class="feature-points"><span>01 / Straightforward inputs</span><span>02 / Instant estimates</span><span>03 / Designed for drivers</span></div></section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">V</span><span>voltora</span></a><span>Smart EV Calculations. Smarter Driving.</span><span>© <span id="year"></span> Voltora</span></footer>
+</body>
+</html>
