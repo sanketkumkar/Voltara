@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://voltara.sanketkumkar77.workers.dev/sitemap.xml
